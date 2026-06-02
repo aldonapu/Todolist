@@ -1,0 +1,37 @@
+.Containerutama{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    .Title{
+        font-weight: bold;
+        font-size: 2rem;
+    }
+    .InputContainer{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        gap: .5rem;
+        
+    }
+    .ListContainer{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+
+        .list{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: .5rem;
+            background-color: whitesmoke;
+            padding: 1rem;
+            margin-top: 1rem;
+            .isi{
+                font-size: 2rem;
+            }
+        }
+    }
+}
