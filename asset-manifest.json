@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/aldonapu/Todolist.git/static/css/main.456b01e1.css",
+    "main.js": "/aldonapu/Todolist.git/static/js/main.64f6bbae.js",
+    "static/js/453.61fd92be.chunk.js": "/aldonapu/Todolist.git/static/js/453.61fd92be.chunk.js",
+    "static/media/InterVariable-Italic.woff2": "/aldonapu/Todolist.git/static/media/InterVariable-Italic.e295f70fe3e2df296c7b.woff2",
+    "static/media/InterVariable.woff2": "/aldonapu/Todolist.git/static/media/InterVariable.a0e477f2f1f9d2376fde.woff2",
+    "index.html": "/aldonapu/Todolist.git/index.html",
+    "main.456b01e1.css.map": "/aldonapu/Todolist.git/static/css/main.456b01e1.css.map",
+    "main.64f6bbae.js.map": "/aldonapu/Todolist.git/static/js/main.64f6bbae.js.map",
+    "453.61fd92be.chunk.js.map": "/aldonapu/Todolist.git/static/js/453.61fd92be.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.456b01e1.css",
+    "static/js/main.64f6bbae.js"
+  ]
+}
